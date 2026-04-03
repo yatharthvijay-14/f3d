@@ -2093,7 +2093,9 @@ void vtkF3DRenderer::UpdateActors()
   if (importerMTime > this->ImporterTimeStamp)
   {
     this->ActorsPropertiesConfigured = false;
+    
     this->GridConfigured = false;
+this->GridInfo = "";
     this->MetaDataConfigured = false;
   }
   this->ImporterTimeStamp = importerMTime;
